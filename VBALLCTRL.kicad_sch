@@ -4144,32 +4144,48 @@
 		(uuid "169c8210-92de-4ba6-a792-429651a6ade4")
 	)
 	(no_connect
-		(at 63.5 152.4)
-		(uuid "2252b88d-43fd-43bc-a87b-77758c8a6423")
-	)
-	(no_connect
-		(at 63.5 149.86)
-		(uuid "360be34f-672d-49a0-af4a-4f5317e661c2")
+		(at 71.12 158.75)
+		(uuid "40ef617a-a2fa-4fa3-a84c-76e992982b76")
 	)
 	(no_connect
 		(at 78.74 152.4)
 		(uuid "443437b4-09ce-4634-88ed-93bb61e7a059")
 	)
 	(no_connect
+		(at 60.96 149.86)
+		(uuid "5853e503-4b1b-4fc2-be99-59fc905cf978")
+	)
+	(no_connect
+		(at 63.5 147.32)
+		(uuid "5c2b5ef7-ba2a-4d39-bd70-9c553e821c60")
+	)
+	(no_connect
+		(at 60.96 152.4)
+		(uuid "689f3a09-dd6e-4c73-a1b4-ff72e6f2b4b8")
+	)
+	(no_connect
 		(at 71.12 157.48)
 		(uuid "702853a5-dcdb-403e-9841-fc8ff689134a")
 	)
 	(no_connect
-		(at 63.5 147.32)
-		(uuid "77433d7e-09c1-4991-8423-ffb517565a3c")
+		(at 60.96 147.32)
+		(uuid "a370a4e7-e86e-4c44-91aa-d16f104d04fe")
 	)
 	(no_connect
 		(at 125.73 68.58)
 		(uuid "ad3a2b38-9178-475e-9172-433828756641")
 	)
 	(no_connect
+		(at 63.5 149.86)
+		(uuid "ba608454-6c34-4283-8cf5-7f8c22065f73")
+	)
+	(no_connect
 		(at 238.76 86.36)
 		(uuid "c092efa8-f217-4db4-9365-62e6d245c677")
+	)
+	(no_connect
+		(at 63.5 152.4)
+		(uuid "f3c20e08-a7a2-4f7a-a890-0a3d3156bf42")
 	)
 	(wire
 		(pts
@@ -5093,7 +5109,7 @@
 	)
 	(global_label "~{VVID}"
 		(shape input)
-		(at 62.23 152.4 180)
+		(at 60.96 152.4 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5103,7 +5119,7 @@
 		)
 		(uuid "6cfaecda-2fe4-40cd-800f-42ec82c7b0a7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.1323 152.4 0)
+			(at 53.8623 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5237,7 +5253,7 @@
 	)
 	(global_label "VVID"
 		(shape input)
-		(at 62.23 147.32 180)
+		(at 60.96 147.32 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5247,7 +5263,7 @@
 		)
 		(uuid "90acb9a9-c030-4aba-9e8b-174e69584254")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55.1323 147.32 0)
+			(at 53.8623 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5261,7 +5277,7 @@
 	)
 	(global_label "VBLANKING"
 		(shape input)
-		(at 62.23 149.86 180)
+		(at 60.96 149.86 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5271,7 +5287,7 @@
 		)
 		(uuid "9455758e-7126-4331-8416-f2bdfdbe53aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 52.169 149.86 0)
+			(at 50.899 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

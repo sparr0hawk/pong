@@ -125,7 +125,6 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * E7p1 and E7p4 are not connected. Only p1 is connected to the pullup network. p4 is unconnected.
 * B7p4 & B7p5 were swapped, p4 should connect to /HSYNC net.
 * The 8000UF, 250UF, and 5UF 10V capacitors were not marked as polarized.
-* Transistors were either mislabeled or not appropriate for board. should be 2N3904 and 2N3906 transistors
 * Q1 symbol mas mirrored and pins mislabeled. Pin 1= emitter.
 * G3p4 & G3p5 were swapped, p4 should go to F3p6
 * HBALLCTRL net label between H4Bpin6 and H4C pin 9 was erroneously labeled "Bb", should be "Ba"

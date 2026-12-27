@@ -4244,7 +4244,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_BJT:2N3904"
+		(symbol "Transistor_BJT:Q_NPN_EBC"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -4255,7 +4255,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Q"
-				(at 5.08 1.905 0)
+				(at 5.08 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4265,8 +4265,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "2N3904"
-				(at 5.08 0 0)
+			(property "Value" "Q_NPN_EBC"
+				(at 5.08 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4276,20 +4276,18 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-				(at 5.08 -1.905 0)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
-					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4298,10 +4296,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
+			(property "Description" "NPN transistor, emitter/base/collector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4334,7 +4331,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "NPN Transistor"
+			(property "ki_keywords" "BJT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4345,18 +4342,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO?92*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "2N3904_0_1"
+			(symbol "Q_NPN_EBC_0_1"
 				(polyline
 					(pts
 						(xy -2.54 0) (xy 0.635 0)
@@ -4393,7 +4379,7 @@
 					)
 				)
 			)
-			(symbol "2N3904_1_1"
+			(symbol "Q_NPN_EBC_1_1"
 				(polyline
 					(pts
 						(xy 0.635 0.635) (xy 2.54 2.54)
@@ -4487,7 +4473,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_BJT:2N3906"
+		(symbol "Transistor_BJT:Q_PNP_EBC"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -4498,7 +4484,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Q"
-				(at 5.08 1.905 0)
+				(at 5.08 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4508,8 +4494,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "2N3906"
-				(at 5.08 0 0)
+			(property "Value" "Q_PNP_EBC"
+				(at 5.08 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4519,20 +4505,18 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-				(at 5.08 -1.905 0)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
-					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3906-D.PDF"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4541,10 +4525,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, TO-92"
+			(property "Description" "PNP transistor, emitter/base/collector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4577,7 +4560,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "PNP Transistor"
+			(property "ki_keywords" "BJT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4588,18 +4571,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO?92*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "2N3906_0_1"
+			(symbol "Q_PNP_EBC_0_1"
 				(polyline
 					(pts
 						(xy -2.54 0) (xy 0.635 0)
@@ -4672,7 +4644,7 @@
 					)
 				)
 			)
-			(symbol "2N3906_1_1"
+			(symbol "Q_PNP_EBC_1_1"
 				(pin passive line
 					(at 2.54 -5.08 90)
 					(length 2.54)
@@ -7863,7 +7835,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3904")
+		(lib_id "Transistor_BJT:Q_NPN_EBC")
 		(at 113.03 116.84 0)
 		(mirror y)
 		(unit 1)
@@ -7885,7 +7857,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2N3904"
+		(property "Value" "2N3643"
 			(at 107.95 115.5701 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7897,16 +7869,14 @@
 			)
 		)
 		(property "Footprint" "pong:pong_TO-92"
-			(at 107.95 118.745 0)
+			(at 107.95 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
-				(justify left)
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
@@ -7918,10 +7888,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
+		(property "Description" "NPN transistor, emitter/base/collector"
 			(at 113.03 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8841,7 +8810,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3906")
+		(lib_id "Transistor_BJT:Q_PNP_EBC")
 		(at 96.52 88.9 0)
 		(mirror x)
 		(unit 1)
@@ -8853,7 +8822,7 @@
 		(dnp no)
 		(uuid "65ba4ca0-41b0-467b-823f-1caf28d9c40f")
 		(property "Reference" "Q2"
-			(at 101.6 90.805 0)
+			(at 101.6 87.122 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8863,8 +8832,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2N3906"
-			(at 101.6 88.9 0)
+		(property "Value" "2N3644"
+			(at 101.6 85.217 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8875,16 +8844,14 @@
 			)
 		)
 		(property "Footprint" "pong:pong_TO-92"
-			(at 101.6 86.995 0)
+			(at 101.6 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
-				(justify left)
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3906-D.PDF"
@@ -8896,10 +8863,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, TO-92"
+		(property "Description" "PNP transistor, emitter/base/collector"
 			(at 96.52 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -9145,7 +9111,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3904")
+		(lib_id "Transistor_BJT:Q_NPN_EBC")
 		(at 78.74 111.76 0)
 		(mirror y)
 		(unit 1)
@@ -9167,7 +9133,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2N3904"
+		(property "Value" "2N3643"
 			(at 73.66 110.4901 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9179,16 +9145,14 @@
 			)
 		)
 		(property "Footprint" "pong:pong_TO-92"
-			(at 73.66 113.665 0)
+			(at 73.66 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
-				(justify left)
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
@@ -9200,10 +9164,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
+		(property "Description" "NPN transistor, emitter/base/collector"
 			(at 78.74 111.76 0)
 			(hide yes)
 			(show_name no)
