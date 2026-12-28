@@ -546,8 +546,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -709,7 +709,7 @@
         "uuid": "6c55baa6-be38-444e-ac95-9cecf812b759"
       }
     ],
-    "used_designators": "#PWR1-2,#PWR4,#PWR9-10,#PWR29,#PWR49,#PWR68,#PWR103-104,F1,R14,RV2,RV4,U2-3",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
