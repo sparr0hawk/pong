@@ -60,7 +60,7 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 
 ## Modifying
 
-The file `pong.kicad_pcb` relies on installing [routed-gothic.ttf](./doc/routed-gothic.ttf). Please install before using.
+Some symbols and many footprints in this project rely on my repository `'kicad-vintage'`. clone that repository and associate the symbols and footprints to your global library before proceeding. It also relies on installing `routed-gothic.ttf`. It is located in kicad-vintage under 'fonts'
 
 ## Manufacturing
 

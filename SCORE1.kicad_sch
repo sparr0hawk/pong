@@ -4703,7 +4703,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 168.91 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4897,7 +4897,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-16"
+		(property "Footprint" "vintage_DIP:pong_DIP-16"
 			(at 52.07 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -5100,7 +5100,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-16"
+		(property "Footprint" "vintage_DIP:pong_DIP-16"
 			(at 240.03 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5378,7 +5378,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5494,7 +5494,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 195.58 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -6390,7 +6390,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 106.68 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6583,7 +6583,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 106.68 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6777,7 +6777,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 170.18 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -6893,7 +6893,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 53.34 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7087,7 +7087,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-16"
+		(property "Footprint" "vintage_DIP:pong_DIP-16"
 			(at 144.78 153.67 0)
 			(hide yes)
 			(show_name no)

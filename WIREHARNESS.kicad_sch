@@ -3949,7 +3949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_edgeconnector"
+		(property "Footprint" "vintage_edgeconnector:pong_edgeconnector"
 			(at 119.38 80.01 0)
 			(hide yes)
 			(show_name no)

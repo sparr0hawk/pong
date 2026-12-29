@@ -5941,7 +5941,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 236.22 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6135,7 +6135,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
+		(property "Footprint" "vintage_capacitor:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 72.39 166.0652 0)
 			(hide yes)
 			(show_name no)
@@ -6372,7 +6372,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 52.07 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6565,7 +6565,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:R_Axial_P400mils"
+		(property "Footprint" "vintage_resistor:R_Axial_P400mils"
 			(at 41.656 152.146 90)
 			(hide yes)
 			(show_name no)
@@ -6645,7 +6645,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 185.42 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6904,7 +6904,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_C_Disc_D10.5mm_W5.0mm_P300mils"
+		(property "Footprint" "vintage_capacitor:pong_C_Disc_D10.5mm_W5.0mm_P300mils"
 			(at 92.71 147.0152 0)
 			(hide yes)
 			(show_name no)
@@ -6984,7 +6984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 95.25 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7178,7 +7178,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 128.27 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7294,7 +7294,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_Crystal_HC49-U_Vertical"
+		(property "Footprint" "vintage_crystal:pong_Crystal_HC49-U_Vertical"
 			(at 52.07 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7454,7 +7454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 68.58 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7570,7 +7570,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:R_Axial_P400mils"
+		(property "Footprint" "vintage_resistor:R_Axial_P400mils"
 			(at 114.046 152.146 90)
 			(hide yes)
 			(show_name no)
@@ -7650,7 +7650,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 78.74 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7766,7 +7766,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 50.8 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -7960,7 +7960,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 104.14 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8157,7 +8157,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 214.63 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8273,7 +8273,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 179.07 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8380,7 +8380,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 123.19 46.99 0)
 			(hide yes)
 			(show_name no)

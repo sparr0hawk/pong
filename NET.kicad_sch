@@ -2490,7 +2490,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 123.19 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2606,7 +2606,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 93.98 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2722,7 +2722,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14"
+		(property "Footprint" "vintage_DIP:pong_DIP-14"
 			(at 160.02 96.52 0)
 			(hide yes)
 			(show_name no)
