@@ -5816,7 +5816,6 @@
 		(uuid "13e70f99-8387-4d89-a549-6dfc46c266fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 105.9762 55.88 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5840,7 +5839,6 @@
 		(uuid "ac821092-13de-4157-beea-656d123d0383")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 105.9762 45.72 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5864,7 +5862,6 @@
 		(uuid "d5e7e976-0450-4cf4-849a-429bd4fc5371")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 35.1753 55.88 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5888,7 +5885,6 @@
 		(uuid "d635de73-b6c4-48ec-a637-282cf8aefc52")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 35.1753 43.18 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
