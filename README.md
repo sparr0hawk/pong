@@ -182,3 +182,8 @@ Below is the roadmap to see this project to completion, based on my guess of how
 Stay tuned for future info on "pongprobe", a diagnostic tool I would like to design that plugs into the edge connector of the pong board and provides diagnostic information to the user about faults on the board, to make troubleshooting easier.
 
 I would also like to create "pong2", a modernized version of PONG that utilizes the newer, power efficient ttls and perhaps less of them in a smaller package, while correcting all the errors.
+
+## Further Reading
+
+[Pong Circuit Visualizer](https://www.falstad.com/pong/vonly.html)
+[Create your own Pong Game](https://beletronics.wordpress.com/pong-game/)
