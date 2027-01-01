@@ -135,7 +135,7 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * A9p5 and B9p5 555 timers showed the capacitor as part of the "14" and "18" nets. In fact they are behind the resistors
 * B5p8 should be part of net "SERVE", not p9
 * B5p9 should be a part of net "/SERVE"
-* Schematics did not show a connection between F4 pin 5 and g4 pin 5. establlished an unknown net to connect them, and removed a capacitor symbol that appears duplicated
+* Schematics did not show a connection between F4 pin 5 and g4 pin 5. establlished an unknown net to connect them, and reworked the connections of F4 and G4 for clarity/accuracy
 * E7p3 was mistakenly tied to the "CLOCK" net. it should be in the "HRESET" net
 * Video sync resistor 22K was mislabeled, actually 2.2K
 * The pull-up resistor network is actually composed of 2 resistors, one left of D9 and one left of B4. I have added another corresponding resistor to the schematic. I also added independent net labels to them and reassigned the appropriate pins, as some ICs are connected only to one or the other

@@ -2131,161 +2131,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C_Polarized"
 			(pin_numbers
 				(hide yes)
@@ -3166,6 +3011,12 @@
 		(uuid "643aea80-39e8-4994-a929-689bbe5745ca")
 	)
 	(junction
+		(at 80.01 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f77bf1a-301d-4911-9381-c244334d75bc")
+	)
+	(junction
 		(at 88.9 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3182,12 +3033,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e15ba0aa-811a-42c7-b9c2-371419a250f1")
-	)
-	(junction
-		(at 114.3 161.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ee14f0f7-6cf0-4623-aa76-c01730866ef5")
 	)
 	(no_connect
 		(at 109.22 77.47)
@@ -3206,16 +3051,6 @@
 			(type default)
 		)
 		(uuid "147449c9-fe35-4bbc-a262-9e94a3ae6a26")
-	)
-	(wire
-		(pts
-			(xy 114.3 161.29) (xy 99.06 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18e2c940-6b7f-46e9-9875-d13085a6c6b3")
 	)
 	(wire
 		(pts
@@ -3279,17 +3114,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 153.67) (xy 80.01 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "482628ca-8fc4-4f79-8a12-8cacc818110c")
-	)
-	(wire
-		(pts
-			(xy 99.06 161.29) (xy 80.01 161.29)
+			(xy 99.06 161.29) (xy 62.23 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3349,7 +3174,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 124.46) (xy 88.9 132.08)
+			(xy 88.9 129.54) (xy 88.9 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3359,7 +3184,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 129.54) (xy 114.3 129.54)
+			(xy 99.06 129.54) (xy 104.14 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3386,6 +3211,16 @@
 			(type default)
 		)
 		(uuid "8483cb52-00a5-4857-b366-c374acc803dd")
+	)
+	(wire
+		(pts
+			(xy 80.01 144.78) (xy 80.01 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a2e93e5-ced8-42d5-be69-f23a0517b76b")
 	)
 	(wire
 		(pts
@@ -3439,16 +3274,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 129.54) (xy 114.3 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2b0c4aa-b527-4c58-baf2-1c0a467230fe")
-	)
-	(wire
-		(pts
 			(xy 107.95 105.41) (xy 115.57 105.41)
 		)
 		(stroke
@@ -3456,6 +3281,16 @@
 			(type default)
 		)
 		(uuid "b601152b-dad7-40ef-8165-67263e52cf98")
+	)
+	(wire
+		(pts
+			(xy 62.23 140.97) (xy 62.23 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc64d319-20e3-4e8e-9094-63d87cabe7b6")
 	)
 	(wire
 		(pts
@@ -3479,6 +3314,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 140.97) (xy 62.23 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e85d16c1-25f7-4e54-8dee-24edcfecea19")
+	)
+	(wire
+		(pts
 			(xy 80.01 144.78) (xy 88.9 144.78)
 		)
 		(stroke
@@ -3496,16 +3341,6 @@
 			(type default)
 		)
 		(uuid "f133c110-94f6-4dd0-ab7e-ae1890cd0642")
-	)
-	(wire
-		(pts
-			(xy 114.3 160.02) (xy 114.3 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f78e31f7-4cea-47f3-89b8-ca810f22c558")
 	)
 	(wire
 		(pts
@@ -3836,7 +3671,7 @@
 	)
 	(global_label "UNKNOWN NET 1"
 		(shape input)
-		(at 114.3 129.54 0)
+		(at 104.14 129.54 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3846,7 +3681,7 @@
 		)
 		(uuid "e42c3ccd-678b-4287-840b-d341becd7373")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.2509 129.54 0)
+			(at 123.0909 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3883,7 +3718,6 @@
 	(global_label "32V"
 		(shape input)
 		(at 124.46 142.24 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3892,7 +3726,7 @@
 		)
 		(uuid "ec99a63f-0bdc-4446-9d3d-4c08ee87817e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.6691 142.24 0)
+			(at 119.634 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4099,7 +3933,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 88.9 124.46 0)
+		(at 88.9 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4110,7 +3944,7 @@
 		(fields_autoplaced yes)
 		(uuid "2f709863-5d7b-425e-adaa-3c43ec55a523")
 		(property "Reference" "#PWR017"
-			(at 88.9 128.27 0)
+			(at 88.9 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4121,7 +3955,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 88.9 119.38 0)
+			(at 88.9 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4131,7 +3965,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 124.46 0)
+			(at 88.9 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4142,7 +3976,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 124.46 0)
+			(at 88.9 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4153,7 +3987,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 88.9 124.46 0)
+			(at 88.9 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4417,10 +4251,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3856d3b6-f40e-408f-831a-3e750354ba97")
 		(property "Reference" "UG4"
-			(at 111.76 140.8998 0)
+			(at 106.172 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4430,7 +4263,7 @@
 			)
 		)
 		(property "Value" "555"
-			(at 111.76 143.4398 0)
+			(at 106.172 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4897,87 +4730,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 114.3 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "77a98d25-d98b-437f-b214-aa9f14cc5261")
-		(property "Reference" "C7"
-			(at 111.506 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" ".1UF"
-			(at 111.506 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "vintage_capacitor:C_Disc_D16.0mm_W5.0mm_P350mils"
-			(at 115.2652 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 114.3 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "cbaebe51-9139-4200-89fb-cce124e552c3")
-		)
-		(pin "1"
-			(uuid "84dae05c-4c5f-4499-9134-4a156963fde0")
-		)
-		(instances
-			(project "pong"
-				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/9b703446-019e-4da1-b716-5e0600f8bd67"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 76.2 149.86 90)
 		(unit 1)
@@ -5175,7 +4927,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 114.3 161.29 0)
+		(at 99.06 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5186,7 +4938,7 @@
 		(fields_autoplaced yes)
 		(uuid "92596bf3-b863-428a-84e1-fadf24488f37")
 		(property "Reference" "#PWR018"
-			(at 114.3 167.64 0)
+			(at 99.06 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5197,7 +4949,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 166.37 0)
+			(at 99.06 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5207,7 +4959,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 161.29 0)
+			(at 99.06 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5218,7 +4970,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 161.29 0)
+			(at 99.06 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5229,7 +4981,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 161.29 0)
+			(at 99.06 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5369,7 +5121,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 80.01 157.48 0)
+		(at 62.23 157.48 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5380,7 +5132,7 @@
 		(dnp no)
 		(uuid "aa6ad842-1c74-4109-910a-310385956a3d")
 		(property "Reference" "C6"
-			(at 76.2 155.3209 0)
+			(at 58.42 155.3209 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5391,7 +5143,7 @@
 			)
 		)
 		(property "Value" "1.0UF"
-			(at 76.2 157.8609 0)
+			(at 58.42 157.8609 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5402,7 +5154,7 @@
 			)
 		)
 		(property "Footprint" "vintage_capacitor:pong_CP_Axial_P650mils"
-			(at 79.0448 161.29 0)
+			(at 61.2648 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5413,7 +5165,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 157.48 0)
+			(at 62.23 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5424,7 +5176,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 80.01 157.48 0)
+			(at 62.23 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
