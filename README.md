@@ -1,6 +1,6 @@
 # About
 
-This repository contains a 1:1 reverse-engineering of the original SYGYZY "PONG" Revision E arcade game PCB released in 1973, identical in both appearance and function. This replica board is accurate, to the trace, to the original board, preserving all "mistakes" that affect gameplay, redrawn entirely in KiCad 10. 
+This repository contains a 1:1 reverse-engineering of the original SYZYGY "PONG" Revision E arcade game PCB released in 1973, identical in both appearance and function. This replica board is accurate, to the trace, to the original board, preserving all "mistakes" that affect gameplay, redrawn entirely in KiCad 10. 
 
 [Schematic PDF](./pong.pdf)
 
