@@ -31,8 +31,6 @@ My hope is that this can serve as:
 3) a source document for hobbyists that maybe want to create or modify the original board for themselves
 4) a source for history and/or preservationist-minded people to appreciate the pong board digitally within a modern EDA, as PONG is considered a historically significant video game, and an impressive example of analog computing. With PONG games becoming rarer, older, and more in disrepair with each passing year, knowledge and information about the boards tend to become lost.
 
-There are a few very useful documentation pieces out there, such as a 106-page dissection of the game by Dr. Hugo R. Holden, which I have mirrored [here](./doc/LAWN_TENNIS.pdf).
-
 # Board Details
 
 ## Physical
@@ -60,7 +58,8 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 
 ## Modifying
 
-Some symbols and many footprints in this project rely on my repository `'kicad-vintage'`. clone that repository and associate the symbols and footprints to your global library before proceeding. It also relies on installing `routed-gothic.ttf`. It is located in kicad-vintage under 'fonts'
+> [!IMPORTANT]
+> This project relies on my dependent KiCad library [kicad-vintage](https://github.com/sparr0hawk/kicad-vintage). Please clone it and set your paths/environment variables appropriately
 
 ## Manufacturing
 
@@ -71,32 +70,16 @@ If you are so inclined to manufacture this PCB for yourself, there are a few thi
 * The silkscreen layer I have created in this file was meant to mimic the lettering and symbol styles seen on similar computer boards of the era. If you prefer to use it please also remember to re-export the soldermask layer described in the point above.
 * There are some open questions in regards to what appropriate substitutions can be made regarding TTL chips on the board. Pong was built with quite a bit more sensitivity than usual to cycle timings than other systems. I am nowhere near an authority on this, but chatGPT tells me some are ok and some are not. Dr Hugo Holden mentions specifically in his paper than an NE555N NMOS timer must be used, and not a CMOS 555, to make this work correctly. below is what ChatGPT spit out:
 
-## Tier 1 - Buy confidently as substitutes
+### Problem parts
 
-* 74LS00
-* 74LS02
-* 74LS04
-* 74LS10
-* 74LS20
-* 74LS27
-* 74LS30
-* 74LS74
-* 74LS86
-* 74LS153
-* 74LS48
+As of 12/31/26, A few of the components are obsolete/rare/hard to find. problem parts include:
 
-## Tier 2 - Good candidates, but validate in the circuit
-
-* 74LS25
-* 74LS83A
-* 74LS90
-* 74LS93
-* 74LS161
-* 74LS107A
-
-## Tier 3 - Retain the original device type
-
-* NE555N
+* SN74(LS)48N BCD-to-seven-segment decoder, common cathode
+* SN74(LS)50N - Dual 2-Wide 2-Input AND-OR-invert Gates (One Gate Expandable)
+* SN74(LS)74(A)0N
+* Fairchild TO-5/105 transistors 2N2906 and 2N3904 - this is an obscure package, you may be able to bend the leads of an equivalent TO-92 to fit the same holes but I have not yet tested this
+* Score selector switch - I do not know what the original part was, or if it is still available. you may have to custom rig a newer switch, all of which that I have seen have smaller footprints.
+* Whatever variable resistors were used I don't know, they have large footprints and it may be difficult to find ones that fit.
 
 # Fixed Schematic Errata
 
@@ -125,7 +108,7 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * E7p1 and E7p4 are not connected. Only p1 is connected to the pullup network. p4 is unconnected.
 * B7p4 & B7p5 were swapped, p4 should connect to /HSYNC net.
 * The 8000UF, 250UF, and 5UF 10V capacitors were not marked as polarized.
-* Q1 symbol mas mirrored and pins mislabeled. Pin 1= emitter.
+* Q1 symbol was mirrored and pins mislabeled. Pin 1= emitter.
 * G3p4 & G3p5 were swapped, p4 should go to F3p6
 * HBALLCTRL net label between H4Bpin6 and H4C pin 9 was erroneously labeled "Bb", should be "Ba"
 * H5p4 and H5p5 were swapped, H5p5 should connect to G5p6
@@ -181,9 +164,12 @@ Below is the roadmap to see this project to completion, based on my guess of how
 
 Stay tuned for future info on "pongprobe", a diagnostic tool I would like to design that plugs into the edge connector of the pong board and provides diagnostic information to the user about faults on the board, to make troubleshooting easier.
 
-I would also like to create "pong2", a modernized version of PONG that utilizes the newer, power efficient ttls and perhaps less of them in a smaller package, while correcting all the errors.
+I would also like to create "pong-ls", a modernized version of PONG that utilizes the newer, power efficient ttls and perhaps less of them in a smaller package, while correcting all the errors.
 
 ## Further Reading
 
 [Pong Circuit Visualizer](https://www.falstad.com/pong/vonly.html)
+
 [Create your own Pong Game](https://beletronics.wordpress.com/pong-game/)
+
+[Dr. Hugo R. Holden's "LAWN TENNIS"](./doc/LAWN_TENNIS.pdf).
